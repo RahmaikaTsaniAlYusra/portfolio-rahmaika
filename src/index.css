@@ -1,0 +1,45 @@
+:root {
+  --bg-page: #fff9f7;
+  --mahogany: #4e1a1a;
+  --mahogany-deep: #381114;
+  --pink: #d96484;
+  --pink-soft: #fde8ee;
+  --sage: #5f8c5b;
+  --sage-soft: #eaf3e8;
+  --surface: rgba(255, 255, 255, 0.85);
+  --text: #361417;
+  --text-dim: #73575b;
+  --line: rgba(78, 26, 26, 0.1);
+  --shadow: 0 16px 40px rgba(78, 26, 26, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(50% 42% at 6% 4%, rgba(244, 162, 184, 0.22) 0%, transparent 70%),
+    radial-gradient(50% 42% at 94% 8%, rgba(149, 193, 145, 0.24) 0%, transparent 70%);
+}
+
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+section {
+  padding: 68px 0;
+}
